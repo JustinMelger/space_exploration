@@ -1,4 +1,4 @@
-use std::f64::consts::PI;
+use simulation::circular_period;
 
 
 fn main() {
@@ -10,13 +10,15 @@ fn main() {
 
     let radius_m: f64 = (400.0 + 6_371.0) * 1_000.0;
     let gm: f64 = 3.986e14;
-    let speed_m_s = (gm / radius_m).sqrt();
-
 
     // circumference = 2 * pi * r
-    let circumference_m = 2.0 * PI * radius_m;
-    let time_s = circumference_m / speed_m_s;
+    let time_s = circular_period(gm, radius_m);
 
+    let outer_radius_m = 2.0 * radius_m;
+    let outer_time_s = circular_period(gm, outer_radius_m);
+    let period_ratio = outer_time_s / time_s;
 
-    println!("{}", time_s);
+    println!("Inner orbit: {:.1} minutes", time_s / 60.0);
+    println!("Outer orbit: {:.1} minutes", outer_time_s / 60.0);
+    println!("The outer orbit takes {period_ratio:.2} times as long.");
 }
