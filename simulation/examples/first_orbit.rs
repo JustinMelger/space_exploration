@@ -1,8 +1,6 @@
 use simulation::circular_period;
 
-
 fn main() {
-
     // speed for a circular orbit 400 km above earth.
     // earth radius = 6,371 km
     // gravitational parameter GM = 3,986 x 10^14 m^3/s^2
