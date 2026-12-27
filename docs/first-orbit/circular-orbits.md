@@ -39,11 +39,11 @@ $$
 v = \sqrt{\frac{\mu}{r}}
 $$
 
-This is the formula in [circular_speed](../simulation/src/lib.rs). Dividing m³/s² by meters gives m²/s². Taking the square root gives m/s. At 400 km altitude, the result is **7,672.59 m/s**.
+This is the formula in [circular_speed](../../simulation/src/lib.rs). Dividing m³/s² by meters gives m²/s². Taking the square root gives m/s. At 400 km altitude, the result is **7,672.59 m/s**.
 
 ## How long does one orbit take?
 
-In a circular orbit the speed stays constant, so [circular_period](../simulation/src/lib.rs) divides the circumference by the speed.
+In a circular orbit the speed stays constant, so [circular_period](../../simulation/src/lib.rs) divides the circumference by the speed.
 
 $$
 T = \frac{2\pi r}{v} = \frac{2\pi r}{\sqrt{\mu/r}} = 2\pi\sqrt{\frac{r^3}{\mu}}
@@ -65,7 +65,7 @@ Doubling the radius doubles the circumference. It also reduces the circular spee
 
 ## Try the experiment
 
-Run [first_orbit.rs](../simulation/examples/first_orbit.rs) from the repository root.
+Run [first_orbit.rs](../../simulation/examples/first_orbit.rs) from the repository root.
 
 ```sh
 cargo run --example first_orbit
@@ -80,6 +80,6 @@ The example reports a period ratio of **2.83**, matching the prediction. It doub
 
 ## What the tests check
 
-Run `cargo test` from the repository root. The two [unit tests](../simulation/src/lib.rs) check the inner orbit against rounded reference values of 7,673 m/s and 5,545 s. They allow absolute errors below 1 m/s and 1 s respectively.
+Run `cargo test` from the repository root. The two [unit tests](../../simulation/src/lib.rs) check the inner orbit against rounded reference values of 7,673 m/s and 5,545 s. They allow absolute errors below 1 m/s and 1 s respectively.
 
-These calculations give us a benchmark for a future simulation. Once we advance the spacecraft's position and velocity in small time steps, we can measure how long it takes to return to its starting point and compare that measurement with the predicted 5,544.86 seconds.
+[All experiments](../README.md) · [Next → Simulating an orbit](simulating-an-orbit.md)
