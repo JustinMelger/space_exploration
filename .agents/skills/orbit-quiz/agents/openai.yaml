@@ -1,0 +1,3 @@
+interface:
+  display_name: "Orbit Quiz"
+  short_description: "Practice orbital physics and Rust one question at a time"
