@@ -1,6 +1,6 @@
 # Architecture decision records
 
-Write an ADR when an approved proposal has been implemented and verified.
+Write an ADR when an approved proposal has been implemented and verified. [P-001](../proposals/P-001-orbital-energy.md) is approved and awaiting implementation.
 
 Give each implemented decision the next unused `ADR-NNN` identifier and a descriptive filename. Include:
 

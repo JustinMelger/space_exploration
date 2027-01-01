@@ -2,6 +2,8 @@
 
 **Planned experiment** · Ten orbits under gravity alone
 
+Under [approved proposal P-001](../architecture/proposals/P-001-orbital-energy.md), the Rust library will calculate specific orbital energy at each step. The experiment will track the largest relative error and the step at which it occurs.
+
 **Question.** How much does the spacecraft's energy per unit mass vary over ten predicted periods of coasting?
 
 **Prediction.** In the ideal model, kinetic and gravitational potential energy can trade places while their sum stays constant. We expect smaller time steps to reduce the numerical error.

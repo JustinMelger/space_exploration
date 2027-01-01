@@ -32,6 +32,7 @@ The [library](../application.md) supplies gravity and circular orbit predictions
 
 **Check.** For the 400 km benchmark, time a return crossing and track the peak relative energy error over ten thrust-free periods. The briefing proposes period error below 1% and energy error below 0.1%. Record the step size and results even if a run misses a target.
 
+[P-001](P-001-orbital-energy.md) is approved for the energy measurement. Implementation and verification are pending. Period measurement remains open.
 
 ### G-02 Simulation state and time
 
