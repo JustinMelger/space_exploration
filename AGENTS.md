@@ -5,6 +5,12 @@ Each expedition turns a physics question into an experiment the player can run.
 
 ## Project references
 
+- For architectural changes, compare the relevant [current views](docs/architecture/README.md)
+  with the code and the [target](docs/architecture/proposals/target-architecture.md).
+  Flag contradictions and trace proposals to a specific gap. Check approved
+  scope and existing decisions before implementing. After verification, update
+  affected views and gaps, record the implemented decision in an ADR and link
+  the evidence. Keep unfinished work in the proposal.
 - Consult the [Foundational Project Design](https://app.notion.com/p/43c41820be2b812ca1fbf0bf5ceda22d)
   when planning milestones, changing architecture or interpreting design goals.
   Distinguish agreed principles from proposals and open questions.

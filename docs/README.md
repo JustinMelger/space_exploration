@@ -1,5 +1,7 @@
 # Space Exploration research notes
 
+Explore the [current architecture](architecture/README.md), compare it with the [target](architecture/proposals/target-architecture.md) or review [open proposals](architecture/proposals/README.md).
+
 ## First Orbit
 
 We start with a circular orbit 400 km above Earth. Each experiment builds on the previous one.
